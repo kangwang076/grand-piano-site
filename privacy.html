@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Grand Piano: 88 Keys Studio</title>
+  <style>
+    :root {
+      --bg: #0c0c0f;
+      --card: #15151a;
+      --border: rgba(212, 175, 55, 0.25);
+      --gold: #e5c158;
+      --text: #f3f3f5;
+      --muted: #a1a1aa;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top center, #1b1710 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.75;
+      min-height: 100vh;
+      padding: 32px 20px 64px;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 28px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand { font-weight: 700; color: var(--gold); font-size: 15px; text-decoration: none; }
+    .nav { display: flex; gap: 12px; align-items: center; }
+    .nav a, .lang-btn {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      background: none;
+      border: 1px solid rgba(255,255,255,0.12);
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .nav a:hover, .lang-btn:hover { color: var(--gold); border-color: var(--border); }
+    .doc {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+    }
+    h1 { font-size: 28px; margin-bottom: 6px; }
+    .meta { color: var(--muted); font-size: 13.5px; margin-bottom: 24px; }
+    h2 { font-size: 17px; color: var(--gold); margin: 22px 0 8px; }
+    p, li { color: #d4d4d8; font-size: 15px; margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    a.inline-link { color: var(--gold); text-decoration: none; }
+    a.inline-link:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      color: #71717a;
+      font-size: 13px;
+    }
+    [data-lang="zh"] { display: none; }
+    body.zh [data-lang="en"] { display: none; }
+    body.zh [data-lang="zh"] { display: block; }
+    body.zh span[data-lang="zh"] { display: inline; }
+    span[data-lang="en"] { display: inline; }
+    body.zh span[data-lang="en"] { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a class="brand" href="index.html">🎹 Grand Piano: 88 Keys Studio</a>
+      <div class="nav">
+        <a href="index.html">
+          <span data-lang="en">Support</span>
+          <span data-lang="zh">技术支持</span>
+        </a>
+        <button class="lang-btn" onclick="toggleLang()" id="langBtn">中文</button>
+      </div>
+    </div>
+
+    <article class="doc">
+      <!-- ENGLISH -->
+      <div data-lang="en">
+        <h1>Privacy Policy</h1>
+        <p class="meta">Effective Date: December 15, 2026 &nbsp;·&nbsp; App: Grand Piano: 88 Keys Studio</p>
+
+        <p>
+          Your privacy matters to us. <strong>Grand Piano: 88 Keys Studio</strong> is designed to work completely offline on your device without collecting your personal data.
+        </p>
+
+        <h2>1. No Personal Data Collection</h2>
+        <p>
+          We do <strong>not</strong> collect, store, sell, or share any personally identifiable information, usage analytics, advertising identifiers (IDFA), or location data. The app contains <strong>no third-party advertising SDKs</strong> and <strong>no third-party tracking SDKs</strong>.
+        </p>
+
+        <h2>2. Microphone Access &amp; Local Recordings</h2>
+        <p>
+          When you choose to record your piano performance, the app requests access to your device's microphone. Audio recordings are saved exclusively in your device's local storage and are never transmitted to any external server. You can delete your recordings inside the app at any time.
+        </p>
+
+        <h2>3. Imported MIDI Files &amp; Preferences</h2>
+        <p>
+          Any <code>.mid</code> / <code>.midi</code> files you import and all app settings (such as selected visual theme, key count, and metronome tempo) are stored solely on your local device.
+        </p>
+
+        <h2>4. In-App Purchases &amp; Subscriptions</h2>
+        <p>
+          All optional Pro subscriptions and lifetime purchases are processed securely by <strong>Apple App Store (StoreKit)</strong>. We never receive or store your credit card details, billing address, or Apple ID credentials.
+        </p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>
+          Because we do not collect any personal information from users of any age, the app complies with COPPA and applicable children's privacy regulations.
+        </p>
+
+        <h2>6. Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated effective date.
+        </p>
+
+        <h2>7. Contact Us</h2>
+        <p>
+          If you have any questions regarding this Privacy Policy, please contact us at:
+          <a class="inline-link" href="mailto:carkit@126.com">carkit@126.com</a>
+        </p>
+      </div>
+
+      <!-- CHINESE -->
+      <div data-lang="zh">
+        <h1>隐私政策</h1>
+        <p class="meta">生效日期：2026 年 12 月 15 日 &nbsp;·&nbsp; 适用应用：Grand Piano: 88 Keys Studio</p>
+
+        <p>
+          我们高度重视您的隐私保护。<strong>Grand Piano: 88 Keys Studio</strong> 是一款本地运行的专业钢琴应用，不会收集您的任何个人隐私数据。
+        </p>
+
+        <h2>1. 不收集个人数据</h2>
+        <p>
+          本应用<strong>不收集、不存储、不出售也不共享</strong>任何可识别个人身份的信息、行为统计数据、广告标识符（IDFA）或位置信息。应用内<strong>不包含任何第三方广告 SDK 或第三方追踪统计 SDK</strong>。
+        </p>
+
+        <h2>2. 麦克风权限与本地录音</h2>
+        <p>
+          仅当您主动使用录音功能录制钢琴演奏时，应用才会向系统申请麦克风权限。您录制的所有音频文件仅保存在您的设备本地存储中，绝不会上传至任何服务器；您可随时在应用内重命名或删除这些录音。
+        </p>
+
+        <h2>3. 导入的 MIDI 文件与偏好设置</h2>
+        <p>
+          您自行导入的 <code>.mid</code> / <code>.midi</code> 乐谱文件以及所有应用设置（视觉主题、白键数、节拍器速度等）均仅保存在您的设备本地。
+        </p>
+
+        <h2>4. 应用内购买与订阅</h2>
+        <p>
+          所有 Pro 会员订阅及终身买断交易均通过 <strong>Apple App Store（StoreKit）</strong> 官方支付系统安全处理。开发者不会获取或存储您的银行卡号、账单地址或 Apple ID 账号信息。
+        </p>
+
+        <h2>5. 儿童隐私保护</h2>
+        <p>
+          由于本应用不收集任何年龄段用户的任何个人信息，因此天然符合 COPPA 及相关儿童隐私保护法规要求。
+        </p>
+
+        <h2>6. 隐私政策更新</h2>
+        <p>
+          我们可能会不定期更新本隐私政策。任何更新都会在本页面公布并注明新的生效日期。
+        </p>
+
+        <h2>7. 联系我们</h2>
+        <p>
+          如您对本隐私政策有任何疑问，请通过以下邮箱与我们联系：
+          <a class="inline-link" href="mailto:carkit@126.com">carkit@126.com</a>
+        </p>
+      </div>
+    </article>
+
+    <footer>
+      <p>&copy; 2026 Grand Piano: 88 Keys Studio</p>
+    </footer>
+  </div>
+
+  <script>
+    function toggleLang() {
+      const isZh = document.body.classList.toggle('zh');
+      document.getElementById('langBtn').textContent = isZh ? 'English' : '中文';
+    }
+    if (navigator.language && navigator.language.toLowerCase().startsWith('zh')) {
+      toggleLang();
+    }
+  </script>
+</body>
+</html>
